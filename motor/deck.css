@@ -65,7 +65,7 @@ body.presentador { background: #121A33; color: #F5F7FA; overflow: auto; }
 
 /* ===== Sistema de cristal azul: tokens y clases del manual ===== */
 /* marca:inicio */
-/* Bloque de marca · manual BeCoach v2.1 · https://marca.becoach.pro
+/* Bloque de marca · manual BeCoach v2.4.1 · https://marca.becoach.pro
 Generado por becoach-marca/scripts/distribuir.py. No lo edites aquí: cambia el manual y vuelve a correrlo. */
 :root {
   --brasa-alta: #FF7A45;
@@ -102,6 +102,21 @@ Generado por becoach-marca/scripts/distribuir.py. No lo edites aquí: cambia el 
   --exito: #1E7A4C;
   --alerta: #A35F00;
   --error: #B3261E;
+  --dato-azul: #3366CC;
+  --dato-azul-alto: #4A80E4;
+  --dato-azul-bajo: #2852B0;
+  --dato-brasa: #FF5A1F;
+  --dato-brasa-alto: #FF7A45;
+  --dato-brasa-bajo: #F04E14;
+  --dato-turquesa: #1D9A8A;
+  --dato-turquesa-alto: #1FA38F;
+  --dato-turquesa-bajo: #167E70;
+  --dato-escala-0: #E8EDF4;
+  --dato-escala-1: #C3D0E6;
+  --dato-escala-2: #8EA8D6;
+  --dato-escala-3: #5B82C8;
+  --dato-escala-4: #3366CC;
+  --dato-escala-5: #1E2A4E;
   --sombra-claro: 0 1px 2px rgba(10,15,31,0.06), 0 12px 32px rgba(30,42,78,0.12);
   --sombra-oscuro: inset 0 1px 0 rgba(255,255,255,0.14), 0 28px 70px rgba(5,8,18,0.55);
   --sombra-brasa: 0 0 0 6px rgba(255,90,31,0.14), 0 24px 60px rgba(196,58,8,0.32);
